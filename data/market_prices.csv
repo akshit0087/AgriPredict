@@ -1,0 +1,362 @@
+State,District,Year,Season,Crop,Price_per_Quintal
+Uttar Pradesh,Lucknow,2019,Kharif,Rice,2685.4477727558956
+Uttar Pradesh,Lucknow,2019,Kharif,Maize,2337.5339971479066
+Uttar Pradesh,Lucknow,2019,Kharif,Arhar,8524.46253667619
+Uttar Pradesh,Lucknow,2019,Rabi,Wheat,2447.850236533428
+Uttar Pradesh,Lucknow,2019,Rabi,Potato,1521.0903168128068
+Uttar Pradesh,Lucknow,2019,Rabi,Mustard,6002.609629572124
+Uttar Pradesh,Lucknow,2020,Kharif,Rice,2965.9904929761137
+Uttar Pradesh,Lucknow,2020,Kharif,Maize,2600.7360500319905
+Uttar Pradesh,Lucknow,2020,Kharif,Arhar,7959.641666550856
+Uttar Pradesh,Lucknow,2020,Rabi,Wheat,2611.031256184122
+Uttar Pradesh,Lucknow,2020,Rabi,Potato,1324.4875276876421
+Uttar Pradesh,Lucknow,2020,Rabi,Mustard,6799.4454566967315
+Uttar Pradesh,Lucknow,2021,Kharif,Rice,2866.02621562309
+Uttar Pradesh,Lucknow,2021,Kharif,Maize,1925.3836233710244
+Uttar Pradesh,Lucknow,2021,Kharif,Arhar,8931.88860144698
+Uttar Pradesh,Lucknow,2021,Rabi,Wheat,
+Uttar Pradesh,Lucknow,2021,Rabi,Potato,1703.612465342742
+Uttar Pradesh,Lucknow,2021,Rabi,Mustard,6916.028432607854
+Uttar Pradesh,Lucknow,2022,Kharif,Rice,2458.432283940536
+Uttar Pradesh,Lucknow,2022,Kharif,Maize,2938.5465625130764
+Uttar Pradesh,Lucknow,2022,Kharif,Arhar,8338.72725974466
+Uttar Pradesh,Lucknow,2022,Rabi,Wheat,3077.9241600955256
+Uttar Pradesh,Lucknow,2022,Rabi,Potato,1516.655413964806
+Uttar Pradesh,Lucknow,2022,Rabi,Mustard,7361.577966735352
+Uttar Pradesh,Lucknow,2023,Kharif,Rice,2798.585513653057
+Uttar Pradesh,Lucknow,2023,Kharif,Maize,2026.1306190443054
+Uttar Pradesh,Lucknow,2023,Kharif,Arhar,7972.230950106743
+Uttar Pradesh,Lucknow,2023,Rabi,Wheat,2690.5867655340917
+Uttar Pradesh,Lucknow,2023,Rabi,Potato,1723.630974204167
+Uttar Pradesh,Lucknow,2023,Rabi,Mustard,6946.213947692648
+Uttar Pradesh,Lucknow,2024,Kharif,Rice,2980.198856789686
+Uttar Pradesh,Lucknow,2024,Kharif,Maize,2330.369327424054
+Uttar Pradesh,Lucknow,2024,Kharif,Arhar,9089.974687128679
+Uttar Pradesh,Lucknow,2024,Rabi,Wheat,2726.258059437058
+Uttar Pradesh,Lucknow,2024,Rabi,Potato,2051.8813924847727
+Uttar Pradesh,Lucknow,2024,Rabi,Mustard,6821.487137895463
+Uttar Pradesh,Kanpur Nagar,2019,Kharif,Rice,2801.9071021068457
+Uttar Pradesh,Kanpur Nagar,2019,Kharif,Maize,2327.837270074736
+Uttar Pradesh,Kanpur Nagar,2019,Kharif,Arhar,8223.967892279723
+Uttar Pradesh,Kanpur Nagar,2019,Rabi,Wheat,2567.833106721447
+Uttar Pradesh,Kanpur Nagar,2019,Rabi,Potato,1489.1084074164419
+Uttar Pradesh,Kanpur Nagar,2019,Rabi,Mustard,6392.768711980559
+Uttar Pradesh,Kanpur Nagar,2020,Kharif,Rice,2630.1235769171626
+Uttar Pradesh,Kanpur Nagar,2020,Kharif,Maize,1922.033547078253
+Uttar Pradesh,Kanpur Nagar,2020,Kharif,Arhar,8528.495947418645
+Uttar Pradesh,Kanpur Nagar,2020,Rabi,Wheat,2233.437271416671
+Uttar Pradesh,Kanpur Nagar,2020,Rabi,Potato,1727.5226988113118
+Uttar Pradesh,Kanpur Nagar,2020,Rabi,Mustard,6173.131617439793
+Uttar Pradesh,Kanpur Nagar,2021,Kharif,Rice,2488.8383699514848
+Uttar Pradesh,Kanpur Nagar,2021,Kharif,Maize,2612.8589908459467
+Uttar Pradesh,Kanpur Nagar,2021,Kharif,Arhar,8178.797015650194
+Uttar Pradesh,Kanpur Nagar,2021,Rabi,Wheat,3101.8349524582645
+Uttar Pradesh,Kanpur Nagar,2021,Rabi,Potato,1666.7692600350924
+Uttar Pradesh,Kanpur Nagar,2021,Rabi,Mustard,7433.800797434251
+Uttar Pradesh,Kanpur Nagar,2022,Kharif,Rice,2970.2118668223993
+Uttar Pradesh,Kanpur Nagar,2022,Kharif,Maize,2838.4185484679583
+Uttar Pradesh,Kanpur Nagar,2022,Kharif,Arhar,7922.497478158631
+Uttar Pradesh,Kanpur Nagar,2022,Rabi,Wheat,2920.374097627796
+Uttar Pradesh,Kanpur Nagar,2022,Rabi,Potato,1585.7639982305443
+Uttar Pradesh,Kanpur Nagar,2022,Rabi,Mustard,6891.160136765326
+Uttar Pradesh,Kanpur Nagar,2023,Kharif,Rice,2942.9447527849443
+Uttar Pradesh,Kanpur Nagar,2023,Kharif,Maize,2850.6389789218733
+Uttar Pradesh,Kanpur Nagar,2023,Kharif,Arhar,9195.516573352446
+Uttar Pradesh,Kanpur Nagar,2023,Rabi,Wheat,2918.741048510417
+Uttar Pradesh,Kanpur Nagar,2023,Rabi,Potato,1870.651850650802
+Uttar Pradesh,Kanpur Nagar,2023,Rabi,Mustard,7581.51370428905
+Uttar Pradesh,Kanpur Nagar,2024,Kharif,Rice,2881.4915271937157
+Uttar Pradesh,Kanpur Nagar,2024,Kharif,Maize,2561.3448514751653
+Uttar Pradesh,Kanpur Nagar,2024,Kharif,Arhar,7381.512507794241
+Uttar Pradesh,Kanpur Nagar,2024,Rabi,Wheat,3180.4810003417138
+Uttar Pradesh,Kanpur Nagar,2024,Rabi,Potato,1372.0931219616944
+Uttar Pradesh,Kanpur Nagar,2024,Rabi,Mustard,6163.140084057392
+Uttar Pradesh,Agra,2019,Kharif,Rice,2908.8000452944675
+Uttar Pradesh,Agra,2019,Kharif,Maize,2489.2247033006697
+Uttar Pradesh,Agra,2019,Kharif,Arhar,7838.553808247904
+Uttar Pradesh,Agra,2019,Rabi,Wheat,2665.4396608537395
+Uttar Pradesh,Agra,2019,Rabi,Potato,1193.9527140849034
+Uttar Pradesh,Agra,2019,Rabi,Mustard,7737.908243129556
+Uttar Pradesh,Agra,2020,Kharif,Rice,2870.2559925279857
+Uttar Pradesh,Agra,2020,Kharif,Maize,2519.261081931193
+Uttar Pradesh,Agra,2020,Kharif,Arhar,8409.189536619551
+Uttar Pradesh,Agra,2020,Rabi,Wheat,2746.0778035192734
+Uttar Pradesh,Agra,2020,Rabi,Potato,1448.9853393019189
+Uttar Pradesh,Agra,2020,Rabi,Mustard,5627.566937300925
+Uttar Pradesh,Agra,2021,Kharif,Rice,2248.2880065438367
+Uttar Pradesh,Agra,2021,Kharif,Maize,2644.3795878305505
+Uttar Pradesh,Agra,2021,Kharif,Arhar,7502.065252645903
+Uttar Pradesh,Agra,2021,Rabi,Wheat,2867.867633393876
+Uttar Pradesh,Agra,2021,Rabi,Potato,1483.2438344725251
+Uttar Pradesh,Agra,2021,Rabi,Mustard,6220.0932674580945
+Uttar Pradesh,Agra,2022,Kharif,Rice,2433.6167026816133
+Uttar Pradesh,Agra,2022,Kharif,Maize,2403.2317198211085
+Uttar Pradesh,Agra,2022,Kharif,Arhar,7862.966126151803
+Uttar Pradesh,Agra,2022,Rabi,Wheat,3054.073534783887
+Uttar Pradesh,Agra,2022,Rabi,Potato,1863.0834444180068
+Uttar Pradesh,Agra,2022,Rabi,Mustard,6557.852137728636
+Uttar Pradesh,Agra,2023,Kharif,Rice,2935.779901905129
+Uttar Pradesh,Agra,2023,Kharif,Maize,2523.5206562196163
+Uttar Pradesh,Agra,2023,Kharif,Arhar,7858.9593993984145
+Uttar Pradesh,Agra,2023,Rabi,Wheat,3154.017011885081
+Uttar Pradesh,Agra,2023,Rabi,Potato,1494.6645062942123
+Uttar Pradesh,Agra,2023,Rabi,Mustard,7130.655920805907
+Uttar Pradesh,Agra,2024,Kharif,Rice,3110.074500277171
+Uttar Pradesh,Agra,2024,Kharif,Maize,2535.9061343173303
+Uttar Pradesh,Agra,2024,Kharif,Arhar,9938.105698013502
+Uttar Pradesh,Agra,2024,Rabi,Wheat,2963.553994397266
+Uttar Pradesh,Agra,2024,Rabi,Potato,1890.0862662083582
+Uttar Pradesh,Agra,2024,Rabi,Mustard,7014.205412858534
+Uttar Pradesh,Varanasi,2019,Kharif,Rice,2427.5521552626205
+Uttar Pradesh,Varanasi,2019,Kharif,Maize,2738.784040378013
+Uttar Pradesh,Varanasi,2019,Kharif,Arhar,6540.801629023287
+Uttar Pradesh,Varanasi,2019,Rabi,Wheat,3179.964655343493
+Uttar Pradesh,Varanasi,2019,Rabi,Potato,1614.8786268046488
+Uttar Pradesh,Varanasi,2019,Rabi,Mustard,6416.693476604695
+Uttar Pradesh,Varanasi,2020,Kharif,Rice,2963.931823617059
+Uttar Pradesh,Varanasi,2020,Kharif,Maize,2188.962948531901
+Uttar Pradesh,Varanasi,2020,Kharif,Arhar,6975.190263662896
+Uttar Pradesh,Varanasi,2020,Rabi,Wheat,2377.8067482045976
+Uttar Pradesh,Varanasi,2020,Rabi,Potato,1459.848634265697
+Uttar Pradesh,Varanasi,2020,Rabi,Mustard,5605.18540386415
+Uttar Pradesh,Varanasi,2021,Kharif,Rice,2851.8222701732498
+Uttar Pradesh,Varanasi,2021,Kharif,Maize,2134.4205076460676
+Uttar Pradesh,Varanasi,2021,Kharif,Arhar,7886.093784328957
+Uttar Pradesh,Varanasi,2021,Rabi,Wheat,3224.643719884298
+Uttar Pradesh,Varanasi,2021,Rabi,Potato,1530.2495135198467
+Uttar Pradesh,Varanasi,2021,Rabi,Mustard,6786.668459040833
+Uttar Pradesh,Varanasi,2022,Kharif,Rice,2588.9176827399942
+Uttar Pradesh,Varanasi,2022,Kharif,Maize,2177.9699387146816
+Uttar Pradesh,Varanasi,2022,Kharif,Arhar,7738.7268328593755
+Uttar Pradesh,Varanasi,2022,Rabi,Wheat,3075.809133765768
+Uttar Pradesh,Varanasi,2022,Rabi,Potato,1852.0913257166455
+Uttar Pradesh,Varanasi,2022,Rabi,Mustard,6139.298086461212
+Uttar Pradesh,Varanasi,2023,Kharif,Rice,3030.2609206021643
+Uttar Pradesh,Varanasi,2023,Kharif,Maize,2946.909834448089
+Uttar Pradesh,Varanasi,2023,Kharif,Arhar,8547.11116230325
+Uttar Pradesh,Varanasi,2023,Rabi,Wheat,3008.061464137036
+Uttar Pradesh,Varanasi,2023,Rabi,Potato,1919.0893302939896
+Uttar Pradesh,Varanasi,2023,Rabi,Mustard,5920.388068375565
+Uttar Pradesh,Varanasi,2024,Kharif,Rice,2665.69272516868
+Uttar Pradesh,Varanasi,2024,Kharif,Maize,1998.124370259474
+Uttar Pradesh,Varanasi,2024,Kharif,Arhar,10960.722754552426
+Uttar Pradesh,Varanasi,2024,Rabi,Wheat,3321.4077726994615
+Uttar Pradesh,Varanasi,2024,Rabi,Potato,1757.1415545959846
+Uttar Pradesh,Varanasi,2024,Rabi,Mustard,7387.126963686311
+Uttar Pradesh,Prayagraj,2019,Kharif,Rice,2553.371029747956
+Uttar Pradesh,Prayagraj,2019,Kharif,Maize,2279.4126199511284
+Uttar Pradesh,Prayagraj,2019,Kharif,Arhar,7065.548861582303
+Uttar Pradesh,Prayagraj,2019,Rabi,Wheat,2538.6983434118474
+Uttar Pradesh,Prayagraj,2019,Rabi,Potato,1501.4401742819853
+Uttar Pradesh,Prayagraj,2019,Rabi,Mustard,6744.183555577089
+Uttar Pradesh,Prayagraj,2020,Kharif,Rice,2697.585238375782
+Uttar Pradesh,Prayagraj,2020,Kharif,Maize,2577.0164806029547
+Uttar Pradesh,Prayagraj,2020,Kharif,Arhar,7044.860945264229
+Uttar Pradesh,Prayagraj,2020,Rabi,Wheat,2504.7771587996936
+Uttar Pradesh,Prayagraj,2020,Rabi,Potato,1473.3513420757945
+Uttar Pradesh,Prayagraj,2020,Rabi,Mustard,6603.406132213645
+Uttar Pradesh,Prayagraj,2021,Kharif,Rice,2712.0087962250664
+Uttar Pradesh,Prayagraj,2021,Kharif,Maize,1989.6473567911391
+Uttar Pradesh,Prayagraj,2021,Kharif,Arhar,7585.224937136502
+Uttar Pradesh,Prayagraj,2021,Rabi,Wheat,2755.9049823359433
+Uttar Pradesh,Prayagraj,2021,Rabi,Potato,1923.2730689311502
+Uttar Pradesh,Prayagraj,2021,Rabi,Mustard,7211.840457912892
+Uttar Pradesh,Prayagraj,2022,Kharif,Rice,2657.741501092794
+Uttar Pradesh,Prayagraj,2022,Kharif,Maize,2284.8697619761
+Uttar Pradesh,Prayagraj,2022,Kharif,Arhar,8314.231300967982
+Uttar Pradesh,Prayagraj,2022,Rabi,Wheat,2957.182481038452
+Uttar Pradesh,Prayagraj,2022,Rabi,Potato,1862.9722169435256
+Uttar Pradesh,Prayagraj,2022,Rabi,Mustard,6278.192385464052
+Uttar Pradesh,Prayagraj,2023,Kharif,Rice,2541.788262100291
+Uttar Pradesh,Prayagraj,2023,Kharif,Maize,2260.9136852248903
+Uttar Pradesh,Prayagraj,2023,Kharif,Arhar,6894.4272391328295
+Uttar Pradesh,Prayagraj,2023,Rabi,Wheat,3308.5787683510325
+Uttar Pradesh,Prayagraj,2023,Rabi,Potato,1308.6562526298399
+Uttar Pradesh,Prayagraj,2023,Rabi,Mustard,6936.909528852553
+Uttar Pradesh,Prayagraj,2024,Kharif,Rice,2661.785718821479
+Uttar Pradesh,Prayagraj,2024,Kharif,Maize,2702.312879627822
+Uttar Pradesh,Prayagraj,2024,Kharif,Arhar,8293.923057457643
+Uttar Pradesh,Prayagraj,2024,Rabi,Wheat,3294.9746179849626
+Uttar Pradesh,Prayagraj,2024,Rabi,Potato,1628.2373442602554
+Uttar Pradesh,Prayagraj,2024,Rabi,Mustard,6483.014436980759
+Uttar Pradesh,Gorakhpur,2019,Kharif,Rice,2756.590440427589
+Uttar Pradesh,Gorakhpur,2019,Kharif,Maize,1758.2983525326495
+Uttar Pradesh,Gorakhpur,2019,Kharif,Arhar,8132.350829077034
+Uttar Pradesh,Gorakhpur,2019,Rabi,Wheat,2755.2270100038027
+Uttar Pradesh,Gorakhpur,2019,Rabi,Potato,1656.6535760700262
+Uttar Pradesh,Gorakhpur,2019,Rabi,Mustard,6100.3352215318455
+Uttar Pradesh,Gorakhpur,2020,Kharif,Rice,2725.193531402957
+Uttar Pradesh,Gorakhpur,2020,Kharif,Maize,2435.3317101013467
+Uttar Pradesh,Gorakhpur,2020,Kharif,Arhar,9539.74521291798
+Uttar Pradesh,Gorakhpur,2020,Rabi,Wheat,2582.384367823199
+Uttar Pradesh,Gorakhpur,2020,Rabi,Potato,1508.851142808774
+Uttar Pradesh,Gorakhpur,2020,Rabi,Mustard,7153.483232153097
+Uttar Pradesh,Gorakhpur,2021,Kharif,Rice,2601.9207674298714
+Uttar Pradesh,Gorakhpur,2021,Kharif,Maize,1995.5469010295064
+Uttar Pradesh,Gorakhpur,2021,Kharif,Arhar,8259.577060611124
+Uttar Pradesh,Gorakhpur,2021,Rabi,Wheat,2771.4766457090423
+Uttar Pradesh,Gorakhpur,2021,Rabi,Potato,1818.0643126886257
+Uttar Pradesh,Gorakhpur,2021,Rabi,Mustard,6498.287693576001
+Uttar Pradesh,Gorakhpur,2022,Kharif,Rice,2773.7181680627973
+Uttar Pradesh,Gorakhpur,2022,Kharif,Maize,2336.0963718377943
+Uttar Pradesh,Gorakhpur,2022,Kharif,Arhar,9470.728609069885
+Uttar Pradesh,Gorakhpur,2022,Rabi,Wheat,3529.3935018644775
+Uttar Pradesh,Gorakhpur,2022,Rabi,Potato,1711.7833282835197
+Uttar Pradesh,Gorakhpur,2022,Rabi,Mustard,6908.888970709122
+Uttar Pradesh,Gorakhpur,2023,Kharif,Rice,3173.0177543519626
+Uttar Pradesh,Gorakhpur,2023,Kharif,Maize,2811.1407534037244
+Uttar Pradesh,Gorakhpur,2023,Kharif,Arhar,7905.346957492797
+Uttar Pradesh,Gorakhpur,2023,Rabi,Wheat,2386.180246473217
+Uttar Pradesh,Gorakhpur,2023,Rabi,Potato,1751.4287154611566
+Uttar Pradesh,Gorakhpur,2023,Rabi,Mustard,6709.731703770148
+Uttar Pradesh,Gorakhpur,2024,Kharif,Rice,3123.176146204824
+Uttar Pradesh,Gorakhpur,2024,Kharif,Maize,2591.6536487655085
+Uttar Pradesh,Gorakhpur,2024,Kharif,Arhar,9040.30703945437
+Uttar Pradesh,Gorakhpur,2024,Rabi,Wheat,3461.7036601747395
+Uttar Pradesh,Gorakhpur,2024,Rabi,Potato,1921.0907926818106
+Uttar Pradesh,Gorakhpur,2024,Rabi,Mustard,8152.20397104315
+Uttar Pradesh,Meerut,2019,Kharif,Rice,2219.670393932693
+Uttar Pradesh,Meerut,2019,Kharif,Maize,2135.370811175056
+Uttar Pradesh,Meerut,2019,Kharif,Arhar,7704.152709992195
+Uttar Pradesh,Meerut,2019,Rabi,Wheat,2851.731630394523
+Uttar Pradesh,Meerut,2019,Rabi,Potato,1735.8458057101227
+Uttar Pradesh,Meerut,2019,Rabi,Mustard,7476.076946158801
+Uttar Pradesh,Meerut,2020,Kharif,Rice,2252.481524844212
+Uttar Pradesh,Meerut,2020,Kharif,Maize,2452.491696066485
+Uttar Pradesh,Meerut,2020,Kharif,Arhar,8931.11314025192
+Uttar Pradesh,Meerut,2020,Rabi,Wheat,2453.561123696121
+Uttar Pradesh,Meerut,2020,Rabi,Potato,1428.7196489682908
+Uttar Pradesh,Meerut,2020,Rabi,Mustard,6380.516440358929
+Uttar Pradesh,Meerut,2021,Kharif,Rice,2975.222923896572
+Uttar Pradesh,Meerut,2021,Kharif,Maize,2262.8133475086684
+Uttar Pradesh,Meerut,2021,Kharif,Arhar,8290.67781979016
+Uttar Pradesh,Meerut,2021,Rabi,Wheat,2816.004737858938
+Uttar Pradesh,Meerut,2021,Rabi,Potato,1608.7334413331084
+Uttar Pradesh,Meerut,2021,Rabi,Mustard,6697.107630653985
+Uttar Pradesh,Meerut,2022,Kharif,Rice,2473.3906012178804
+Uttar Pradesh,Meerut,2022,Kharif,Maize,2460.7152221505544
+Uttar Pradesh,Meerut,2022,Kharif,Arhar,8971.870455758904
+Uttar Pradesh,Meerut,2022,Rabi,Wheat,3189.1399063434314
+Uttar Pradesh,Meerut,2022,Rabi,Potato,1302.8301577216687
+Uttar Pradesh,Meerut,2022,Rabi,Mustard,6741.991377629338
+Uttar Pradesh,Meerut,2023,Kharif,Rice,3253.1969992813206
+Uttar Pradesh,Meerut,2023,Kharif,Maize,2458.866804578615
+Uttar Pradesh,Meerut,2023,Kharif,Arhar,10984.76835973939
+Uttar Pradesh,Meerut,2023,Rabi,Wheat,3722.8283256925984
+Uttar Pradesh,Meerut,2023,Rabi,Potato,1901.1069901586563
+Uttar Pradesh,Meerut,2023,Rabi,Mustard,6957.807343014437
+Uttar Pradesh,Meerut,2024,Kharif,Rice,2736.6876115032746
+Uttar Pradesh,Meerut,2024,Kharif,Maize,2465.8338638167656
+Uttar Pradesh,Meerut,2024,Kharif,Arhar,10014.110249539257
+Uttar Pradesh,Meerut,2024,Rabi,Wheat,3500.2716635433408
+Uttar Pradesh,Meerut,2024,Rabi,Potato,1616.3308890864043
+Uttar Pradesh,Meerut,2024,Rabi,Mustard,5834.990160456819
+Uttar Pradesh,Bareilly,2019,Kharif,Rice,2414.101805667715
+Uttar Pradesh,Bareilly,2019,Kharif,Maize,2520.879873407771
+Uttar Pradesh,Bareilly,2019,Kharif,Arhar,8190.985860200915
+Uttar Pradesh,Bareilly,2019,Rabi,Wheat,2976.589949499371
+Uttar Pradesh,Bareilly,2019,Rabi,Potato,1366.048266359397
+Uttar Pradesh,Bareilly,2019,Rabi,Mustard,6483.216230484739
+Uttar Pradesh,Bareilly,2020,Kharif,Rice,3170.9423503593753
+Uttar Pradesh,Bareilly,2020,Kharif,Maize,2012.2459163981937
+Uttar Pradesh,Bareilly,2020,Kharif,Arhar,6810.2420882813985
+Uttar Pradesh,Bareilly,2020,Rabi,Wheat,2762.917150219182
+Uttar Pradesh,Bareilly,2020,Rabi,Potato,1316.5648295765725
+Uttar Pradesh,Bareilly,2020,Rabi,Mustard,6230.709068213226
+Uttar Pradesh,Bareilly,2021,Kharif,Rice,1877.396376159295
+Uttar Pradesh,Bareilly,2021,Kharif,Maize,2683.3132288273487
+Uttar Pradesh,Bareilly,2021,Kharif,Arhar,8615.55268157768
+Uttar Pradesh,Bareilly,2021,Rabi,Wheat,2835.5401779389
+Uttar Pradesh,Bareilly,2021,Rabi,Potato,1545.2843112084088
+Uttar Pradesh,Bareilly,2021,Rabi,Mustard,7497.115421233884
+Uttar Pradesh,Bareilly,2022,Kharif,Rice,2647.134889532697
+Uttar Pradesh,Bareilly,2022,Kharif,Maize,2150.5971605220716
+Uttar Pradesh,Bareilly,2022,Kharif,Arhar,8527.338811286361
+Uttar Pradesh,Bareilly,2022,Rabi,Wheat,2890.2959450193484
+Uttar Pradesh,Bareilly,2022,Rabi,Potato,1766.7770708207709
+Uttar Pradesh,Bareilly,2022,Rabi,Mustard,6329.448566135521
+Uttar Pradesh,Bareilly,2023,Kharif,Rice,2555.5451493406636
+Uttar Pradesh,Bareilly,2023,Kharif,Maize,2559.9392145431616
+Uttar Pradesh,Bareilly,2023,Kharif,Arhar,9057.869629159795
+Uttar Pradesh,Bareilly,2023,Rabi,Wheat,2621.89884975635
+Uttar Pradesh,Bareilly,2023,Rabi,Potato,1611.7276432852095
+Uttar Pradesh,Bareilly,2023,Rabi,Mustard,6308.497744695083
+Uttar Pradesh,Bareilly,2024,Kharif,Rice,2950.8761713738386
+Uttar Pradesh,Bareilly,2024,Kharif,Maize,2552.019130095189
+Uttar Pradesh,Bareilly,2024,Kharif,Arhar,7983.074342779216
+Uttar Pradesh,Bareilly,2024,Rabi,Wheat,3440.7901824929913
+Uttar Pradesh,Bareilly,2024,Rabi,Potato,1663.2436339343205
+Uttar Pradesh,Bareilly,2024,Rabi,Mustard,7759.564680190127
+Uttar Pradesh,Moradabad,2019,Kharif,Rice,2403.237886763388
+Uttar Pradesh,Moradabad,2019,Kharif,Maize,2105.1665725110524
+Uttar Pradesh,Moradabad,2019,Kharif,Arhar,5449.182299161293
+Uttar Pradesh,Moradabad,2019,Rabi,Wheat,2916.0667821420748
+Uttar Pradesh,Moradabad,2019,Rabi,Potato,1183.3470593559578
+Uttar Pradesh,Moradabad,2019,Rabi,Mustard,7367.968248256648
+Uttar Pradesh,Moradabad,2020,Kharif,Rice,2391.0467297721043
+Uttar Pradesh,Moradabad,2020,Kharif,Maize,2499.7118194683403
+Uttar Pradesh,Moradabad,2020,Kharif,Arhar,7077.7071257438265
+Uttar Pradesh,Moradabad,2020,Rabi,Wheat,2460.186748002224
+Uttar Pradesh,Moradabad,2020,Rabi,Potato,1767.196986734658
+Uttar Pradesh,Moradabad,2020,Rabi,Mustard,6305.956196613376
+Uttar Pradesh,Moradabad,2021,Kharif,Rice,2253.5085400173416
+Uttar Pradesh,Moradabad,2021,Kharif,Maize,2463.2954306501483
+Uttar Pradesh,Moradabad,2021,Kharif,Arhar,10098.753557154998
+Uttar Pradesh,Moradabad,2021,Rabi,Wheat,2712.733657886421
+Uttar Pradesh,Moradabad,2021,Rabi,Potato,1707.62994010208
+Uttar Pradesh,Moradabad,2021,Rabi,Mustard,5815.24368800189
+Uttar Pradesh,Moradabad,2022,Kharif,Rice,2703.8771937774372
+Uttar Pradesh,Moradabad,2022,Kharif,Maize,2937.8958801927392
+Uttar Pradesh,Moradabad,2022,Kharif,Arhar,9010.142541514007
+Uttar Pradesh,Moradabad,2022,Rabi,Wheat,3140.755967875356
+Uttar Pradesh,Moradabad,2022,Rabi,Potato,1590.2157827628841
+Uttar Pradesh,Moradabad,2022,Rabi,Mustard,7014.179709676084
+Uttar Pradesh,Moradabad,2023,Kharif,Rice,2648.518764808408
+Uttar Pradesh,Moradabad,2023,Kharif,Maize,2444.3934661756725
+Uttar Pradesh,Moradabad,2023,Kharif,Arhar,8904.687293009993
+Uttar Pradesh,Moradabad,2023,Rabi,Wheat,3367.1914565229145
+Uttar Pradesh,Moradabad,2023,Rabi,Potato,1763.417541107448
+Uttar Pradesh,Moradabad,2023,Rabi,Mustard,6733.814168289233
+Uttar Pradesh,Moradabad,2024,Kharif,Rice,3070.8900670309067
+Uttar Pradesh,Moradabad,2024,Kharif,Maize,3342.8376019384614
+Uttar Pradesh,Moradabad,2024,Kharif,Arhar,9481.41088138463
+Uttar Pradesh,Moradabad,2024,Rabi,Wheat,3061.0660809546043
+Uttar Pradesh,Moradabad,2024,Rabi,Potato,1755.7971640209805
+Uttar Pradesh,Moradabad,2024,Rabi,Mustard,8003.093511208375
+Uttar Pradesh,Jhansi,2019,Kharif,Rice,2511.9617661027187
+Uttar Pradesh,Jhansi,2019,Kharif,Maize,2351.4369442715547
+Uttar Pradesh,Jhansi,2019,Kharif,Arhar,6309.927020925459
+Uttar Pradesh,Jhansi,2019,Rabi,Wheat,2850.9968316492427
+Uttar Pradesh,Jhansi,2019,Rabi,Potato,1353.1216520263188
+Uttar Pradesh,Jhansi,2019,Rabi,Mustard,6687.929858046365
+Uttar Pradesh,Jhansi,2020,Kharif,Rice,2426.050469187347
+Uttar Pradesh,Jhansi,2020,Kharif,Maize,2059.401301377167
+Uttar Pradesh,Jhansi,2020,Kharif,Arhar,8405.904103445479
+Uttar Pradesh,Jhansi,2020,Rabi,Wheat,3301.236634431341
+Uttar Pradesh,Jhansi,2020,Rabi,Potato,1588.6744156381158
+Uttar Pradesh,Jhansi,2020,Rabi,Mustard,6453.920246376789
+Uttar Pradesh,Jhansi,2021,Kharif,Rice,2543.6929238839602
+Uttar Pradesh,Jhansi,2021,Kharif,Maize,2395.3136923717348
+Uttar Pradesh,Jhansi,2021,Kharif,Arhar,8032.522185725167
+Uttar Pradesh,Jhansi,2021,Rabi,Wheat,2823.967511477374
+Uttar Pradesh,Jhansi,2021,Rabi,Potato,1598.374471735995
+Uttar Pradesh,Jhansi,2021,Rabi,Mustard,6128.65895770809
+Uttar Pradesh,Jhansi,2022,Kharif,Rice,3150.8959688180275
+Uttar Pradesh,Jhansi,2022,Kharif,Maize,2161.1949219082912
+Uttar Pradesh,Jhansi,2022,Kharif,Arhar,8781.318297506701
+Uttar Pradesh,Jhansi,2022,Rabi,Wheat,3106.861801367858
+Uttar Pradesh,Jhansi,2022,Rabi,Potato,1873.3730601848695
+Uttar Pradesh,Jhansi,2022,Rabi,Mustard,6772.948241132329
+Uttar Pradesh,Jhansi,2023,Kharif,Rice,3347.350360740869
+Uttar Pradesh,Jhansi,2023,Kharif,Maize,2294.0677432370394
+Uttar Pradesh,Jhansi,2023,Kharif,Arhar,9150.5238276022
+Uttar Pradesh,Jhansi,2023,Rabi,Wheat,2805.2883906660295
+Uttar Pradesh,Jhansi,2023,Rabi,Potato,1643.0881759678925
+Uttar Pradesh,Jhansi,2023,Rabi,Mustard,7200.605227243312
+Uttar Pradesh,Jhansi,2024,Kharif,Rice,2896.728391716588
+Uttar Pradesh,Jhansi,2024,Kharif,Maize,2609.256022149461
+Uttar Pradesh,Jhansi,2024,Kharif,Arhar,9784.960872917496
+Uttar Pradesh,Jhansi,2024,Rabi,Wheat,3194.3216210756073
+Uttar Pradesh,Jhansi,2024,Rabi,Potato,1816.0940785624343
+Uttar Pradesh,Jhansi,2024,Rabi,Mustard,8402.693999088822
+Uttar Pradesh,Lucknow,2024,Kharif,Rice,2980.198856789686

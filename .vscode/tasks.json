@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup: create .venv and install requirements",
+      "type": "shell",
+      "osx": { "command": "python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt" },
+      "linux": { "command": "python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt" },
+      "windows": { "command": "py -m venv .venv; .venv\\Scripts\\pip install -r requirements-dev.txt" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run AgriPredict",
+      "type": "shell",
+      "osx": { "command": ".venv/bin/python -m streamlit run app.py" },
+      "linux": { "command": ".venv/bin/python -m streamlit run app.py" },
+      "windows": { "command": ".venv\\Scripts\\python -m streamlit run app.py" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Train models",
+      "type": "shell",
+      "osx": { "command": ".venv/bin/python train_models.py" },
+      "linux": { "command": ".venv/bin/python train_models.py" },
+      "windows": { "command": ".venv\\Scripts\\python train_models.py" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "osx": { "command": ".venv/bin/python -m pytest -q" },
+      "linux": { "command": ".venv/bin/python -m pytest -q" },
+      "windows": { "command": ".venv\\Scripts\\python -m pytest -q" },
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
